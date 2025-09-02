@@ -26,6 +26,8 @@ function App() {
           {/* Redirect root to /welcome */}
           <Route path="/" element={<WelcomePage />} />
           <Route path="/welcome" element={<WelcomePage />} />
+            {/* Redirect /home to /welcome */}
+            <Route path="/home" element={<WelcomePage />} />
           {/* Admin Dashboard route without Header/Footer */}
           <Route path="/admindashboard" element={<UserDetailsSection />} />
           {/* All other routes with Header/Footer */}
